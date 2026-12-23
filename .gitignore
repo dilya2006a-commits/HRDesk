@@ -1,0 +1,38 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Database and personal data
+*.db
+*.db-wal
+*.db-shm
+
+# Secrets
+client_secret.json
+.env
+.env.*
+*.pem
+*.key
+
+# macOS
+.DS_Store
+__pycache__/
+client_secret.json
+token.json
+.env
+
+__pycache__/
+client_secret.json
+token.json
+.env
+
+*.db
+*.db-shm
+*.db-wal
